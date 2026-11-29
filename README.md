@@ -73,3 +73,7 @@ Siddhi Sharma
 ## 📌 Note
 
 The SQLite database is generated locally and is excluded from GitHub using `.gitignore`.
+## 📸 Website Preview
+
+### Homepage
+![AgroIndia Homepage](homepage.png)
