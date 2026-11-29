@@ -77,3 +77,7 @@ The SQLite database is generated locally and is excluded from GitHub using `.git
 
 ### Homepage
 ![AgroIndia Homepage](homepage.png)
+![AgroIndia Homepage](marketplace.png)
+![AgroIndia Homepage](livemap.png)
+![AgroIndia Homepage](analytics.png)
+![AgroIndia Homepage](crop_doctor.png)
