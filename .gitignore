@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Database - do not upload user data
+users.db
+*.db
+
+# Environment variables
+.env
+
+# Editor settings
+.vscode/
